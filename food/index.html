@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Royal Food Court — Food Menu | قائمة الأكل</title>
+<meta name="description" content="Royal Food Court, Hurghada — Food menu">
+<meta name="theme-color" content="#ECE6D8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;0,800;1,400&family=Archivo+Black&family=Cairo:wght@400;600;700&display=swap">
+<style>
+:root{--or:#E8562E;--red:#C8341F;--ink:#2A1F1A;--mute:#6B5A4E;--stone:#ECE6D8;--paper:#F7F3EA;--rule:#D5CCBA;--pad:clamp(44px,6vw,80px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--stone);color:var(--ink);font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,p{margin:0}
+.frame{position:relative;min-height:100vh;padding:0 var(--pad);overflow-x:clip}
+.frame::before,.frame::after{content:"";position:fixed;top:0;bottom:0;width:13px;border-left:6px solid var(--or);border-right:3px solid var(--or);z-index:5;pointer-events:none}
+.frame::before{left:clamp(6px,2vw,24px)}
+.frame::after{right:clamp(6px,2vw,24px);border-left-width:3px;border-right-width:6px}
+header{position:relative;display:flex;justify-content:center;padding:44px 0 0}
+header::before{content:"";position:absolute;left:-100px;right:-100px;top:52%;height:5px;background:var(--or)}
+.portal{position:relative;background:var(--paper);border:6px solid var(--or);outline:2px solid var(--or);outline-offset:8px;padding:clamp(22px,4vw,34px) clamp(22px,6vw,60px);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.city{font-weight:700;font-size:13px;letter-spacing:.45em;color:var(--red)}
+.city span{font-family:'Cairo',sans-serif;letter-spacing:0}
+.logo{display:flex;align-items:center;gap:12px}
+h1{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:clamp(56px,13vw,104px);line-height:.95;color:var(--red)}
+.fs{height:clamp(50px,11vw,92px);width:auto;fill:var(--red)}
+.fc{font-weight:800;font-size:clamp(24px,6vw,46px);line-height:1;color:var(--red);letter-spacing:.02em}
+.sub{margin-top:8px;font-size:17px}.sub .ar{font-family:'Cairo',sans-serif;font-weight:600}.dot{color:var(--or)}
+nav{position:sticky;top:0;z-index:4;margin:40px calc(-1*var(--pad)) 0;padding:12px var(--pad);background:rgba(236,230,216,.96);border-bottom:1px solid var(--rule);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1.5px solid var(--or);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.04em;background:var(--paper)}
+nav a span{font-family:'Cairo',sans-serif;font-weight:600;color:var(--red)}
+nav a:hover,nav a:focus-visible{background:var(--or);color:#fff}nav a:hover span,nav a:focus-visible span{color:#fff}
+main{max-width:1040px;margin:36px auto 0;columns:3 280px;column-gap:44px}
+section{break-inside:avoid;margin:0 0 38px}
+.h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:8px;border-bottom:3px solid var(--or);margin-bottom:4px}
+h2{font-weight:800;font-size:20px;letter-spacing:.06em;text-transform:uppercase}
+.har{font-family:'Cairo',sans-serif;font-weight:700;font-size:19px;color:var(--red)}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid var(--rule)}
+.en{flex:1;min-width:0;font-size:16px}
+li .ar{font-family:'Cairo',sans-serif;font-size:14px;color:var(--mute);white-space:nowrap}
+.pr{min-width:28px;text-align:right;font-weight:800;font-size:16px;color:var(--red)}
+figure{margin:0 0 38px;break-inside:avoid;text-align:center}
+figure svg{display:block;max-width:320px;margin:0 auto}
+figcaption{margin-top:10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+footer{max-width:1040px;margin:10px auto 0;padding:10px 0 48px;display:flex;align-items:center;gap:20px}
+footer::before,footer::after{content:"";flex:1;height:2px;background:var(--or)}
+footer p{font-style:italic;font-size:17px;text-align:center}
+.cur{text-align:center;font-size:12px;color:var(--mute);padding-bottom:28px}.cur span{font-family:'Cairo',sans-serif}
+.switch{display:flex;justify-content:center;gap:10px;margin-top:34px}
+.switch a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:2px solid var(--red);color:var(--red);text-decoration:none;font-weight:800;font-size:14px;letter-spacing:.12em;text-transform:uppercase;background:var(--paper)}
+.switch a span{font-family:'Cairo',sans-serif;letter-spacing:0;text-transform:none}
+.switch a.on{background:var(--red);color:#fff}
+.call{display:flex;flex-direction:column;align-items:center;gap:4px;max-width:420px;margin:22px auto 0;padding:14px 18px;background:var(--paper);border:4px solid var(--or);outline:2px solid var(--or);outline-offset:4px;color:var(--red);text-decoration:none}
+.call small{font-weight:800;font-size:12px;letter-spacing:.3em;color:var(--ink)}.call small span{font-family:'Cairo',sans-serif;letter-spacing:0;color:var(--red)}
+.call b{display:flex;align-items:center;gap:10px;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:clamp(22px,6vw,28px)}
+.call svg{width:24px;height:24px;fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div class="frame">
+<header><div class="portal">
+<p class="city">HURGHADA · <span lang="ar">الغردقة</span></p>
+<div class="logo"><h1>ROYAL</h1><svg class="fs" viewBox="0 0 60 100" aria-hidden="true"><path d="M4 4h4v26h3V4h4v26h3V4h4v30c0 6-4 9-7 10v52a4 4 0 0 1-8 0V44c-3-1-7-4-7-10z"/><path d="M46 4c7 0 11 9 11 19 0 9-4 15-8 17v56a4 4 0 0 1-8 0V40c-4-2-8-8-8-17 0-10 6-19 13-19z"/></svg></div>
+<p class="fc">FOOD COURT</p>
+<p class="sub">Food Menu <span class="dot">·</span> <span class="ar" lang="ar" dir="rtl">قائمة الأكل</span></p>
+</div></header>
+<div class="switch"><a href="../" class="">Drinks <span lang="ar">المشروبات</span></a><a href="../food/" class="on">Food <span lang="ar">الأكل</span></a></div>
+<a class="call" href="tel:01016008717"><small>ORDER NOW · <span lang="ar">للطلب</span></small><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>01016008717</b></a>
+<nav id="nav" aria-label="Menu sections"></nav>
+<main id="menu"></main>
+<footer><p>Great food brings people together</p></footer>
+<p class="cur">Prices in EGP · <span lang="ar" dir="rtl">الأسعار بالجنيه المصري</span></p>
+</div>
+<script>
+const M=[["sand","Sandwiches","السندوتشات",[["Kofta","كفتة",80],["Hot Dog","هوت دوج",80],["Original Strips","ستريبس أوريجنال",85],["Zinger","زنجر",85],["Chicken Fajita","فاهيتا فراخ",100],["Shawarma","شاورما",120]]],["friesand","Fries Sandwiches","سندوتشات البطاطس",[["Syrian Fries","بطاطس سوري",50],["Mozzarella Fries","بطاطس موتزاريلا",70],["Mixed Cheese Fries","بطاطس ميكس جبن",80]]],["pasta","Pasta","الباستا",[["White Sauce Pasta","باستا وايت صوص",80],["Red Sauce Pasta","باستا ريد صوص",80],["Negresco","نجرسكو",120],["Chicken Pasta","باستا تشيكن",120]]],["burger","Beef Burger","بيف برجر",[["Classic","برجر كلاسيك",120],["Double Strips","برجر دبل ستريبس",160],["Double","برجر دبل",170]]],["crepe","Crepe","كريب",[["Mixed Cheese Crepe","كريب مكس جبن",90],["Hot Dog Crepe","كريب هوت دوج",90],["Crepe Strips","كريب ستريبس",100],["Burger Crepe","كريب برجر",125],["Fajita Crepe","كريب فاهيتا",125]]],["packs","Fries Packs","باكت البطاطس",[["Small Fries Pack","باكت بطاطس صغير",25],["Medium Fries Pack","باكت بطاطس وسط",40],["Large Fries Pack","باكت بطاطس كبير",50],["Mozzarella Fries Pack","باكت بطاطس موتزاريلا",65],["Hot Dog Fries Pack","باكت بطاطس هوت دوج",75],["Strips Fries Pack","باكت بطاطس ستريبس",85]]],["sweet","Desserts & Snacks","ديزرتس وسناكس",[["Cotton Candy","غزل البنات",20],["Popcorn","فشار",25],["Zalabia – Small","زلابية صغيرة",25],["Zalabia – Large","زلابية كبيرة",50]]]];
+const nav=document.getElementById("nav"),menu=document.getElementById("menu");
+for(const [id,en,ar,items] of M){
+const a=document.createElement("a");a.href="#"+id;a.innerHTML=en+' <span lang="ar">'+ar+'</span>';nav.appendChild(a);
+const s=document.createElement("section");s.id=id;
+s.innerHTML='<div class="h"><h2>'+en+'</h2><span class="har" lang="ar" dir="rtl">'+ar+'</span></div><ul>'+items.map(([e,r,p])=>'<li><span class="en">'+e+'</span><span class="ar" lang="ar" dir="rtl">'+r+'</span><span class="pr">'+p+'</span></li>').join("")+'</ul>';
+menu.appendChild(s);}
+const f=document.createElement("figure");
+f.innerHTML='<svg viewBox="0 0 320 230" role="img" aria-label="Royal Food Court storefront"><rect x="0" y="40" width="320" height="140" fill="#F7F3EA"/><rect x="0" y="62" width="320" height="4" fill="#E8562E"/><rect x="96" y="20" width="128" height="160" fill="#F7F3EA" stroke="#D5CCBA"/><rect x="106" y="28" width="108" height="152" fill="none" stroke="#E8562E" stroke-width="4"/><rect x="94" y="54" width="4" height="126" fill="#E8562E"/><rect x="222" y="54" width="4" height="126" fill="#E8562E"/><text x="160" y="56" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="17" fill="#C8341F">ROYAL</text><text x="160" y="72" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="9" fill="#C8341F">FOOD COURT</text><rect x="122" y="84" width="76" height="96" fill="#2E2E30"/><line x1="160" y1="84" x2="160" y2="180" stroke="#555" stroke-width="1.5"/><rect x="10" y="84" width="74" height="96" fill="#2E2E30"/><line x1="47" y1="84" x2="47" y2="180" stroke="#555"/><line x1="10" y1="120" x2="84" y2="120" stroke="#555"/><rect x="236" y="84" width="74" height="96" fill="#2E2E30"/><line x1="273" y1="84" x2="273" y2="180" stroke="#555"/><line x1="236" y1="120" x2="310" y2="120" stroke="#555"/><rect x="80" y="180" width="160" height="8" fill="#E3D9C6"/><rect x="72" y="188" width="176" height="8" fill="#D9CDB6"/><rect x="0" y="196" width="320" height="34" fill="#3F8A4C"/><path d="M84 198c0-14 5-28 9-34 4 6 9 20 9 34z" fill="#fff" stroke="#D5CCBA"/><path d="M218 198c0-14 5-28 9-34 4 6 9 20 9 34z" fill="#fff" stroke="#D5CCBA"/></svg><figcaption>A brighter tomorrow, together</figcaption>';
+menu.appendChild(f);
+</script>
+</body>
+</html>
